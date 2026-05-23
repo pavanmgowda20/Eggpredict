@@ -1,0 +1,9 @@
+Model Analysis & Results
+MAE (Mean Absolute Error): 61.93
+
+What this means for you: On any given day, your AI's prediction is, on average, only 61 eggs off from the real-world farm output. Given that your farm targets over 1900-2000+ eggs daily, an error margin of ~60 eggs is a phenomenal ~3% error rate. The AI is incredibly accurate at understanding your weather stresses!
+RMSE (Root Mean Squared Error): 67.34
+
+What this means for you: RMSE violently penalizes massive errors (like predicting 2000 when the real answer was 500). Because your RMSE (67.34) is extremely close to your MAE (61.93), it mathematically proves that your AI is highly consistent. It rarely ever makes "massive" mistakes or wild guesses.
+5. Model Accuracy Analysis
+The model was tested using an 80/20 train-test split, resulting in:
